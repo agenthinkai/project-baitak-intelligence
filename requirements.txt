@@ -1,0 +1,35 @@
+# Project Baitak: Sovereign Banking Intelligence Suite
+# Requirements for Python 3.9+
+
+# Core Data Science & ML
+scikit-learn==1.8.0
+pandas==2.0.0
+numpy==1.24.0
+scipy==1.17.1
+
+# Vector Database & Memory
+chromadb==0.3.21
+sentence-transformers==2.2.2
+
+# LLM & API Integration
+google-generativeai==0.3.0
+openai==1.3.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Optional: Data Visualization (for future dashboard)
+matplotlib==3.7.0
+seaborn==0.12.0
+plotly==5.14.0
+
+# Optional: API & Web Framework (for future REST API)
+fastapi==0.104.0
+uvicorn==0.24.0
+pydantic==2.0.0
+
+# Development & Testing
+pytest==7.4.0
+black==23.10.0
+flake8==6.1.0
